@@ -1,0 +1,15 @@
+{
+  "name": "chat-agent-platform",
+  "version": "1.0.0",
+  "description": "Enterprise-grade conversational AI platform with frontend and backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run dev --prefix backend\" \"npm start --prefix frontend\"",
+    "install-all": "npm install --prefix backend && npm install --prefix frontend"
+  },
+  "author": "Narmadha",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
